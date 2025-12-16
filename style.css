@@ -1,0 +1,204 @@
+:root {
+    --bg: #050505;
+    --card: #0d0d0d;
+    --text: #e2e2e2;
+    --neon: #00eaff;
+    --neon2: #ff00c8;
+    --shadow: 0 0 25px var(--neon);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?w=1600') no-repeat center center/cover;
+    color: #fff;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #111;
+}
+header h1 { 
+    color: var(--neon);
+     font-weight:900;
+      font-size:28px;
+       text-shadow: var(--shadow);
+    }
+nav a {
+     margin:0 15px;
+      font-size:18px; 
+      color:var(--text);
+       text-decoration:none;
+        transition:.3s;
+    }
+nav a:hover {
+     color:var(--neon);
+      text-shadow: var(--shadow);
+    }
+
+/* Hero */
+.hero {
+     height:100vh;
+      display:flex; 
+      justify-content:space-between;
+       align-items:center;
+        padding:100px 50px;
+    }
+.hero-text {
+     max-width:600px;
+    }
+.hero-text h2 {
+     font-size:50px; 
+     color: var(--neon);
+      text-shadow: var(--shadow);
+       margin-bottom:20px;
+    }
+.hero-text p {
+     font-size:20px; 
+     line-height:1.6;
+     }
+.glow-btn {
+     margin-top:30px;
+      padding:12px 30px; 
+      font-size:18px;
+       background:transparent; 
+       border:2px solid var(--neon); 
+       color:var(--neon); 
+       border-radius:8px; 
+       cursor:pointer; 
+       text-shadow: var(--shadow);
+        transition:.4s;
+    }
+.glow-btn:hover {
+     background:var(--neon); 
+     color:black;
+     }
+
+/* Profile Image */
+.profile-img {
+     width:330px;
+      height:330px;
+       border-radius:50%;
+        border:5px solid var(--neon);
+         box-shadow:0 0 30px var(--neon);
+          transition:0.5s all;
+        }
+.profile-img:hover {
+     box-shadow:0 0 60px var(--neon2),0 0 90px var(--neon);
+      transform: translateY(-10px) translateX(5px) scale(1.05);
+    }
+
+/* Socials */
+.socials {
+     margin-top:20px; 
+    }
+.socials a { 
+    font-size:30px;
+     margin-right:20px;
+      color:var(--neon);
+       text-shadow: var(--shadow);
+        transition:.3s;
+    }
+.socials a:hover {
+     color:var(--neon2);
+      text-shadow:0 0 25px var(--neon2);
+    }
+
+/* Sections */
+.section {
+     padding:80px 50px;
+     }
+.section h2 {
+     text-align:center;
+      color:var(--neon);
+       text-shadow:var(--shadow);
+        margin-bottom:40px;
+         font-size:40px;
+         }
+.card {
+    max-width:900px;
+     margin:auto;
+      padding:30px;
+       background:var(--card);
+        border-radius:20px;
+         border:1px solid var(--neon);
+          box-shadow:var(--shadow);
+        }
+
+/* Portfolio */
+.portfolio-grid {
+    display:grid;
+     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+.work {
+     background:#0a0a0a;
+      padding:20px;
+       border-radius:20px;
+        border:1px solid var(--neon2);
+         text-align:center; 
+         transition:.4s;
+         }
+.work:hover { 
+    transform:translateY(-10px); 
+    box-shadow:0 0 25px var(--neon2);
+}
+.work img {
+     width:100%;
+      border-radius:10px;
+    }
+
+/* Contact Form */
+.contact-box {
+     max-width:700px;
+      margin:auto; 
+      padding:35px;
+       background:var(--card);
+        border-radius:20px;
+         border:1px solid var(--neon);
+          box-shadow:var(--shadow);
+        }
+input, textarea {
+     width:100%;
+      margin-bottom:20px;
+       padding:14px; 
+       border-radius:10px;
+        background:#0a0a0a;
+         border:1px solid var(--neon);
+          color:var(--text);
+        }
+textarea {
+     height:150px;
+    }
+.send-btn {
+     width:100%; 
+     padding:12px; 
+     background:var(--neon);
+      border:none; 
+      border-radius:10px; 
+      font-size:18px;
+       color:black;
+        cursor:pointer;
+         transition:.3s;}
+.send-btn:hover {
+     background:var(--neon2);
+     }
+
+.page {
+     scroll-behavior:smooth;
+}
+.hidden {
+     display:none; 
+    }
